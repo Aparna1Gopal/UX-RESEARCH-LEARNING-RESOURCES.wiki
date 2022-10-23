@@ -47,6 +47,7 @@ Upcoming Resources
 **Curated by: Aparna Gopal**
 
 📫 How to reach me: https://www.linkedin.com/in/aparnagopal/
+
 Please contact me in the case you have any further resources to add to this list!
 
 
