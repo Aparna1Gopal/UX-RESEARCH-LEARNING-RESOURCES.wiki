@@ -46,9 +46,8 @@ Upcoming Resources
 ### Thank you for visiting! 
 **Curated by: Aparna Gopal**
 
-Please contact me in the case you have any further resources to add to this list!
-
 📫 How to reach me: https://www.linkedin.com/in/aparnagopal/
+Please contact me in the case you have any further resources to add to this list!
 
 
 ![Copy of Case Study Cover Page_5](https://user-images.githubusercontent.com/86335455/197381565-1408d63e-4734-4a09-9c6e-d33d778ecf3b.png)
