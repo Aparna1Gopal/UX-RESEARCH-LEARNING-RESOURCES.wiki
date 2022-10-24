@@ -31,6 +31,7 @@
 * [UXR Method: Survey Design](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/2)
 * [UXR Method: Screener Surveys](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/1)
 * [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
+* [Impact and Insights of UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/31)
 
 Upcoming Resources
 * [Setting up a continual Research Process: Usability testing of design prototypes](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
