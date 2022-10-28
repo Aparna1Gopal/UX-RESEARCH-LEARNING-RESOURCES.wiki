@@ -58,7 +58,7 @@
 
 ### Upcoming Resources
 
-* [Setting up a continual Research Process: Usability testing of design prototypes](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
+* [Setting up a continual Research Process loop](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
 * [Lean UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/20)
 * [CKAN (Comprehensive Knowledge Archive Network](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/29)
 * [UX and Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
