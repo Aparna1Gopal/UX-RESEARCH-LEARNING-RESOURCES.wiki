@@ -8,14 +8,10 @@
 
 * [User Experience Research 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/3)
 * [Selecting UX RESEARCH METHODS](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/10)
-* [Design Systems 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/9)
-* [Preparing for UXR Job Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/7)
 * [Research Plan for UX studies](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/5)
 * [Sample Size: Selecting the right sample size in your UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/28)
 * [ResearchOps](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/27)
-* [Inclusive Design and Accessibility](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/23)
 * [Asking GOOD RESEARCH QUESTIONS](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/21)
-* [UX Research Portfolio](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/19)
 * [Competitive Analysis and Comparative Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/14)
 * [Benchmarking](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/12)
 * [Agile Framework in UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/6)
@@ -52,6 +48,11 @@
 * [AI in UX | Automation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
 * [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
 * [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
+* [Preparing for UXR Job Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/7)
+* [UX Research Portfolio](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/19)
+* [Design Systems 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/9)
+* [Inclusive Design and Accessibility](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/23)
+
 
 ***
 
@@ -61,40 +62,6 @@
 * [Lean UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/20)
 * [CKAN (Comprehensive Knowledge Archive Network](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/29)
 * [UX and Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
-
-
- 
-* [Documenting diverse Usability Testing Methods](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/13)
-* [Selecting UX RESEARCH METHODS](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/10)
-* [Design Systems 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/9)
-* [Preparing for UXR Job Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/7)
-* [Research Plan for UX studies](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/5)
-* [Sample Size: Selecting the right sample size in your UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/28)
-* [ResearchOps](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/27)
-* [Usability Testing: Heuristic Evaluation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/24)
-* [Inclusive Design and Accessibility](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/23)
-* [Usability Testing: First Click Tests](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/22)
-* [Asking GOOD RESEARCH QUESTIONS](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/21)
-* [UX Research Portfolio](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/19)
-* [Usability Testing: Preference Testing](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/18)
-* [UXR Method: User/Customer Journey Mapping](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/17)
-* [Usability Testing: Card Sorting](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/16)
-* [Usability Testing: Gap Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/15)
-* [Competitive Analysis and Comparative Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/14)
-* [Benchmarking](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/12)
-* [Usability Testing: Task Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/11)
-* [Qualitative UXR Methods: User Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/8)
-* [Agile Framework in UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/6)
-* [UXR Method: Survey Design](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/2)
-* [UXR Method: Screener Surveys](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/1)
-* [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
-* [Impact and Insights of UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/31)
-* [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
-* [Stakeholder buy-in](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/32)
-* [AI in UX | Automation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
-
-
-
 
 ***
 
