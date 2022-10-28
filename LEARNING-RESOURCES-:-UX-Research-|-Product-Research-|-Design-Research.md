@@ -7,7 +7,6 @@
 ### UX Research 101
 
 * [User Experience Research 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/3)
-
 * [Selecting UX RESEARCH METHODS](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/10)
 * [Design Systems 101](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/9)
 * [Preparing for UXR Job Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/7)
