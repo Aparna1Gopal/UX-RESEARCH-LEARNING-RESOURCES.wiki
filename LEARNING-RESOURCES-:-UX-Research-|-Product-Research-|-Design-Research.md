@@ -34,12 +34,12 @@
 * [Impact and Insights of UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/31)
 * [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
 * [Stakeholder buy-in](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/32)
+* [AI in UX | Automation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
 
 Upcoming Resources
 * [Setting up a continual Research Process: Usability testing of design prototypes](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
 * [Lean UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/20)
 * [CKAN (Comprehensive Knowledge Archive Network](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/29)
-* [AI in UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
 * [UX and Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
 
 
