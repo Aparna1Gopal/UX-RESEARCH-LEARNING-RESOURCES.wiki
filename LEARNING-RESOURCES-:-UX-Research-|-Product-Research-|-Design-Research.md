@@ -32,6 +32,7 @@
 * [UXR Method: Screener Surveys](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/1)
 * [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
 * [Impact and Insights of UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/31)
+* [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
 * [Stakeholder buy-in](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/32)
 
 Upcoming Resources
