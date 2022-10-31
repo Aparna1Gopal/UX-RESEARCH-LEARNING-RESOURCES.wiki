@@ -37,6 +37,7 @@
 * [Usability Testing: Preference Testing](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/18)
 * [UXR Method: User/Customer Journey Mapping](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/17)
 * [Usability Testing: Card Sorting](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/16)
+* [Usability Testing: Tree Tests & Information Architecture (IA)](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/35)
 * [Usability Testing: Gap Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/15)
 * [Usability Testing: First Click Tests](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/22)
 * [Usability Testing: Heuristic Evaluation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/24)
