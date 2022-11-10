@@ -48,6 +48,7 @@
 
 ### Other Resources | Improving your Craft
 
+* [Digital Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
 * [AI in UX | Automation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
 * [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
 * [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
@@ -61,7 +62,7 @@
 
 ### Upcoming Resources
 
-* [UX and Sustainability | Digital Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
+* [UX and Sustainability]()
 * [Usability Testing: A/B Testing](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/34)
 * [Lean UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/20)
 * [CKAN (Comprehensive Knowledge Archive Network](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/29)
