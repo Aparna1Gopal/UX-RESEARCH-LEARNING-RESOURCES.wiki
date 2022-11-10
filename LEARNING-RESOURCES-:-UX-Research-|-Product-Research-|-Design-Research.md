@@ -25,6 +25,7 @@
 ### Generative Research | Discovery Research | Qualitative Methods
 
 * [Qualitative UXR Methods: User Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/8)
+* [Setting up a continual Research Process loop](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
 
 
 ***
@@ -60,11 +61,10 @@
 
 ### Upcoming Resources
 
-* [Setting up a continual Research Process loop](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/4)
+* [UX and Sustainability | Digital Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
 * [Usability Testing: A/B Testing](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/34)
 * [Lean UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/20)
 * [CKAN (Comprehensive Knowledge Archive Network](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/29)
-* [UX and Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
 
 ***
 
