@@ -41,6 +41,7 @@
 * [Usability Testing: Gap Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/15)
 * [Usability Testing: First Click Tests](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/22)
 * [Usability Testing: Heuristic Evaluation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/24)
+* [Concept Testing in UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/36)
 
 ***
 
