@@ -51,6 +51,7 @@
 * [Digital Sustainability](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/25)
 * [AI in UX | Automation](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/26)
 * [Building your MVP/Startup](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/33)
+* [Additional Resources for transitioning UX'ers](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/38)
 * [Personal Branding](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/30)
 * [Preparing for UXR Job Interviews](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/7)
 * [UX Research Portfolio](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/19)
