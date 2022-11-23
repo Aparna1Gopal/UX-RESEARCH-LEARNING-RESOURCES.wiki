@@ -17,6 +17,7 @@
 * [Agile Framework in UX](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/6)
 * [Impact and Insights of UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/31)
 * [Stakeholder buy-in](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/32)
+* [CONSENT Requirements for UX Research](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/39)
 
 
 
