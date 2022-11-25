@@ -33,11 +33,11 @@
 
 ### Evaluative Research | Quantitative Methods
 * [Documenting diverse Usability Testing Methods](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/13)
-* [UXR Method: Survey Design](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/2)
-* [UXR Method: Screener Surveys](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/1)
+* [SURVEYS: Best Practices & Survey Design](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/2)
+* [SURVEYS: Screener Surveys](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/1)
 * [Usability Testing: Task Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/11)
 * [Usability Testing: Preference Testing](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/18)
-* [UXR Method: User/Customer Journey Mapping](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/17)
+* [User & Customer Journey Mapping](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/17)
 * [Usability Testing: Card Sorting](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/16)
 * [Usability Testing: Tree Tests & Information Architecture (IA)](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/35)
 * [Usability Testing: Gap Analysis](https://github.com/Aparna1Gopal/UX-RESEARCH-LEARNING-RESOURCES/issues/15)
